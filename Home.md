@@ -7,12 +7,12 @@ In order to ease the installation of this tool, it has been added to the service
 Click 'choose' here and then enter a name for the service. The platform will then go ahead and install the service to your studio, once it is completed, click 'finish'.
 
 ## Accessing the Monitor
-After this installation process is complete, you will not be able to view the monitor yet. To view the monitor the project needs to be made public. To do this in the enter the Service in the studio and in Service Settings under Security put a tick into 'Make this Service Public to all Projects and Services' click save, and then re-deploy the service.
+After this installation process is complete, you will not be able to view the monitor yet. To view the monitor the project needs to be made public. To do this enter the Service's configuration screen in the studio and in Service Settings under Security put a tick into 'Make this Service Public to all Projects and Services' click save, and then re-deploy the service.
 
 The Monitor can then be viewed either in the preview section of the studio, or else at the URL listed under 'Current Host' in the deploy page.
 
 ## Configuring the Database
-The app will now be available, but should be displaying steps to get the database set up, you can follow those, or they are also detailed here:
+The app will now be available, but it will have an error displayed that it cannot contact Mongo. It will display the steps involved in getting the database set up and you can follow those, they are also detailed here:
 - Click into this app's data browser (for the current environment)
 - Click 'upgrade database' to upgrade the collection to dedicated collection
 - Click 'Upgrade now'.
