@@ -12,7 +12,7 @@ After this installation process is complete, you will not be able to view the mo
 The Monitor can then be viewed either in the preview section of the studio, or else at the URL listed under 'Current Host' in the deploy page.
 
 ## Configuring the Database
-The app will now be available, but it will have an error displayed that it cannot contact Mongo. It will display the steps involved in getting the database set up and you can follow those, they are also detailed here:
+The app will now be available, but it will have an error displayed stating that it cannot contact the Mongo database. The app will display the steps involved in getting the database set up and you can follow those, they are also detailed here:
 - Click into this app's data browser (for the current environment)
 - Click 'upgrade database' to upgrade the collection to dedicated collection
 - Click 'Upgrade now'.
