@@ -1,9 +1,3 @@
-## The Health Monitor
-This tool is used on the Feed Henry platform and will enable you to configure it to attempt a connection to any end-point you expect to be available, at a specified interval. The tool will track the connectivity to that end-point and keep statistics such as it's uptime and current status.
-
-The most common use-case for this health monitor is when your Feed Henry platform is connecting to a service in a separate network and you want to be able to see at a glance if the two services are able to communicate.
-
-## Installation
 In order to ease the installation of this tool, it has been added to the service catalog in the Feed Henry platform. This can be found in the Feed Henry studio by clicking 'Services & APIs' and then clicking 'Provision mBaaS Service/API'. If you select monitoring in the available categories on the left, you will see the template listed on the right.
 
 Click 'choose' here and then enter a name for the service. The platform will then go ahead and install the service to your studio, once it is completed, click 'finish'.
